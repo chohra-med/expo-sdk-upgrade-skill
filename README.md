@@ -22,7 +22,7 @@ Sponsored by [AI Mobile Launcher](https://aimobilelauncher.com?utm_source=github
 
 ## Start
 
-**1. Clone it into the folder that holds your app repository.** The per-app commands in step 2 expect the clone and the app side by side.
+**1. `cd` to the folder that holds your app repository, then clone.** The commands in step 2 expect the clone and the app side by side.
 
 ```bash
 git clone https://github.com/chohra-med/expo-sdk-upgrade-skill.git
@@ -32,7 +32,7 @@ git clone https://github.com/chohra-med/expo-sdk-upgrade-skill.git
 
 **2. Copy the skill into your agent's skill folder.** Keep the folder name `expo-sdk-upgrade`. Pick one.
 
-Claude Code, for all your projects (run from the folder you cloned into):
+Claude Code, for all your projects (run from that same folder, the parent of the clone):
 
 ```bash
 mkdir -p ~/.claude/skills/expo-sdk-upgrade
@@ -63,7 +63,7 @@ Use $expo-sdk-upgrade to plan our upgrade to Expo SDK 58. Identify each SDK hop,
 
 `$expo-sdk-upgrade` is how Codex mentions a skill. In Claude Code, send the same request without the `$`: Claude loads the skill when the request matches its description.
 
-"Planning only" means what it says. The agent inspects the project and returns a plan, with no edits, installs, generation or builds. Drop those two words when you want it to run the hop.
+"Planning only" means what it says. The agent inspects the project and returns a plan, with no edits, installs, generation or builds. Drop those two words when you want it to run the upgrade.
 
 <br>
 
