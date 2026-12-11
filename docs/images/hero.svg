@@ -12,21 +12,21 @@
     <text x="88" y="335" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" fill="#7FC9A0">$expo-sdk-upgrade</text>
 
     <rect x="720" y="52" width="392" height="80" rx="12" fill="#1B241E" stroke="#2A332D" stroke-width="2"/>
-    <text x="746" y="86" font-size="14" letter-spacing="1.5" fill="#9AA39C" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace">1 · BASELINE</text>
+    <text x="746" y="86" font-size="14" letter-spacing="1.5" fill="#9AA39C" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace">BASELINE</text>
     <text x="746" y="115" font-size="20" fill="#F0F0EE">Capture the pre-upgrade build</text>
 
     <path d="M916 132 V170" stroke="#7FC9A0" stroke-width="2" fill="none"/>
     <path d="M910 162 L916 172 L922 162" stroke="#7FC9A0" stroke-width="2" fill="none"/>
 
     <rect x="720" y="172" width="392" height="80" rx="12" fill="#0E1210" stroke="#7FC9A0" stroke-width="2"/>
-    <text x="746" y="206" font-size="14" letter-spacing="1.5" fill="#7FC9A0" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace">2 · ONE HOP</text>
+    <text x="746" y="206" font-size="14" letter-spacing="1.5" fill="#7FC9A0" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace">ONE HOP</text>
     <text x="746" y="235" font-size="20" fill="#F0F0EE">One SDK hop, one checkpoint</text>
 
     <path d="M916 252 V290" stroke="#7FC9A0" stroke-width="2" fill="none"/>
     <path d="M910 282 L916 292 L922 282" stroke="#7FC9A0" stroke-width="2" fill="none"/>
 
     <rect x="720" y="292" width="392" height="80" rx="12" fill="#1B241E" stroke="#2A332D" stroke-width="2"/>
-    <text x="746" y="326" font-size="14" letter-spacing="1.5" fill="#9AA39C" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace">3 · VERIFY</text>
+    <text x="746" y="326" font-size="14" letter-spacing="1.5" fill="#9AA39C" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace">VERIFY</text>
     <text x="746" y="355" font-size="20" fill="#F0F0EE">Compare candidate to baseline</text>
   </g>
 </svg>

@@ -2,7 +2,7 @@
 
 <h1><img src="docs/images/hero.svg" alt="expo-sdk-upgrade: an agent skill that upgrades an Expo app one SDK hop at a time, from a baseline build to a verified candidate" width="100%"></h1>
 
-**Expo SDK upgrades your agent plans, runs and checks against a baseline.**
+**Your agent plans, runs and checks Expo SDK upgrades against a baseline.**
 
 An agent skill for Claude Code and Codex that plans, applies and verifies incremental Expo SDK upgrades in React Native apps, SDK 58 included. It normally moves one SDK at a time and checks every candidate build against a baseline captured before anything changed.
 
