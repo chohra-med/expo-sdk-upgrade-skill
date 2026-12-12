@@ -1,10 +1,16 @@
 <div align="center">
 
-<h1><img src="docs/images/hero.svg" alt="expo-sdk-upgrade: an agent skill that upgrades an Expo app one SDK hop at a time, from a baseline build to a verified candidate" width="100%"></h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/banner-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="docs/images/banner-light.png">
+  <img src="docs/images/banner-light.png" alt="expo-sdk-upgrade, an agent skill for Claude Code and Codex: upgrade Expo one hop at a time, then launch it. Below, the five stations of the Casa Factory line, where this skill works at the plan station, on a real run, 12 Dec 2026, Expo boilerplate PR 30: plan with 3 hops and 7 checks, build with 1 commit per hop, test with Jest 90 of 90 green, evidence with 3 launch failures caught, CI/CD with GitHub Actions off, so the 4 workflow steps ran locally. Dark mode (PR 32) and German (PR 33) ran the same line. Every PR is still open." width="100%">
+</picture>
 
 **Your agent plans, runs and checks Expo SDK upgrades against a baseline.**
 
 An agent skill for Claude Code and Codex that plans, applies and verifies incremental Expo SDK upgrades in React Native apps, SDK 58 included. It normally moves one SDK at a time and checks every candidate build against a baseline captured before anything changed.
+
+It works on the line of [**Casa Factory**](https://casainnov.com/casa-factory?utm_source=github&utm_medium=readme&utm_campaign=expo-sdk-upgrade-skill), a software factory for AI coding agents. On 12 Dec 2026 its five stations (plan, build, test, evidence, CI/CD) ran three tickets on the open-source [Expo boilerplate](https://github.com/chohra-med/expo_boilerplate): [SDK 55 to 58](https://github.com/chohra-med/expo_boilerplate/pull/30), where this skill did the planning and the checks, then [dark mode](https://github.com/chohra-med/expo_boilerplate/pull/32) and [German](https://github.com/chohra-med/expo_boilerplate/pull/33). All three pull requests are still open.
 
 <!--
   Badges go here once the repo is public (no badges while it is private):
@@ -67,7 +73,41 @@ Use $expo-sdk-upgrade to plan our upgrade to Expo SDK 58. Identify each SDK hop,
 
 <br>
 
-![One run, five stages: plan, baseline, migrate one hop, verify, fix and report. A plan-only request ends after the plan; the next SDK hop restarts at migrate from a validated checkpoint.](docs/images/flow.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/flow-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="docs/images/flow-light.png">
+  <img src="docs/images/flow-light.png" alt="One run, five stages: plan, baseline, one hop, verify, fix and report. Stage 3 aligns dependencies, then builds and launches the app. A plan-only request ends after the plan; the next SDK hop restarts at stage 3 from a validated checkpoint." width="100%">
+</picture>
+
+## What it found on a real app
+
+The skill took the open-source [Expo boilerplate](https://github.com/chohra-med/expo_boilerplate) from SDK 55 to 58 ([PR #30](https://github.com/chohra-med/expo_boilerplate/pull/30)). The JavaScript checks looked fine: Jest 90 of 90, both bundle exports, and expo-doctor 19 of 20 (the one miss flags packages that should not be installed directly). Then a Release build on an iPhone 17 simulator would not start.
+
+| What broke | What the native log said |
+| --- | --- |
+| The React Native Firebase config plugin could not find its insertion point in the SDK 58 `AppDelegate.swift`, so `FirebaseApp.configure()` never ran. | `No Firebase App '[DEFAULT]' has been created` |
+| `react-native-nitro-modules` 0.35.4 does not implement the selector React Native 0.88 calls. | `Failed to install Nitro` |
+| React Navigation 6 stack and drawer call `InteractionManager.createInteractionHandle`, which React Native 0.88 removed. | `Cannot read property 'createInteractionHandle' of undefined` |
+
+No JavaScript check can see these three. So the skill now builds and launches every hop before it calls the hop green, with three cheap checks before the build ([`references/device-run.md`](references/device-run.md)).
+
+With local workarounds for the three, the device run walked the whole journey on SDK 58. These are its screens. PR #30 stays open until the real fixes land in it.
+
+<table>
+  <tr>
+    <td align="center" width="33%"><img src="docs/images/run/01-welcome.png" alt="Welcome screen of the Expo boilerplate on SDK 58" width="200"><br><sub>Cold launch reaches the welcome screen.</sub></td>
+    <td align="center" width="33%"><img src="docs/images/run/04-questionnaire-1.png" alt="Onboarding questionnaire, first question" width="200"><br><sub>Onboarding asks its first question.</sub></td>
+    <td align="center" width="33%"><img src="docs/images/run/09-login-filled.png" alt="Login screen with demo credentials filled in" width="200"><br><sub>Sign-in, against a local mock API.</sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td align="center" width="33%"><img src="docs/images/run/12-home.png" alt="Home screen after sign-in" width="200"><br><sub>Home after sign-in.</sub></td>
+    <td align="center" width="33%"><img src="docs/images/run/13-todos.png" alt="Todos screen with 110 active and 90 completed" width="200"><br><sub>Todos: 110 active, 90 completed.</sub></td>
+    <td align="center" width="33%"><img src="docs/images/run/14-settings.png" alt="Settings screen with the Light, Dark and System theme switch" width="200"><br><sub>Settings, with the theme switch.</sub></td>
+  </tr>
+</table>
 
 ## Why this exists
 
@@ -84,6 +124,8 @@ So the skill makes the agent do the unglamorous part first. It records what the 
 | 3. Migrate one hop | Aligns the Expo packages and third-party dependencies, applies the hop's breaking changes, then updates native projects by ownership: Continuous Native Generation (native folders regenerated from app config and plugins), hand-maintained, or mixed. Then builds the app natively, launches it cold, walks the main journey and reads the native log. | `migration.md`, `sdk-58.md`, `device-run.md` |
 | 4. Verify | Walks the relevant screens and journeys on the actual candidate. Tests functionality and performance separately, and makes performance claims only from release builds on matched physical devices. | `verification.md`, `runtime-and-release.md` when OTA or release readiness is in scope |
 | 5. Fix, recheck, report | Repeats each failure on baseline and candidate, makes the smallest in-scope fix, reruns the failing case, then reports the validated revision, checks, caveats, open blockers and readiness. | `verification.md` |
+
+These are the skill's own stages. The banner at the top shows the factory stations around it.
 
 The skill is one file plus five references, and the agent opens a reference only when the stage needs it:
 
