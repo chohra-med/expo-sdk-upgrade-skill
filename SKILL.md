@@ -27,7 +27,9 @@ Reproduce the existing CI install and relevant checks before modifying the app. 
 
 ## 3. Migrate one hop
 
-Align the Expo cohort and third-party packages, apply the hop's breaking changes, then update native projects according to their ownership. When a plugin touches a changing native entry point or template, test that integration in a scratch checkout before broad changes. Review manifest, lockfile, generated changes, patches and effective build settings. Verify a clean install, existing checks, and bundles for the supported platforms. Build and launch the app where tooling permits. Use the first failing layer to diagnose the problem before changing another layer.
+Align the Expo cohort and third-party packages, apply the hop's breaking changes, then update native projects according to their ownership. When a plugin touches a changing native entry point or template, test that integration in a scratch checkout before broad changes. Review manifest, lockfile, generated changes, patches and effective build settings. Verify a clean install, existing checks, and bundles for the supported platforms. Use the first failing layer to diagnose the problem before changing another layer.
+
+**Launch every hop before calling it green.** Green JavaScript checks cannot see a config plugin that skipped a native init call, a JSI module built for the previous React Native interface, or a dependency that calls a removed React Native API. All three passed Jest, Doctor and bundle exports on a real SDK 58 upgrade and stopped the app at launch. Run the cheap pre-launch checks, then build natively, install, launch cold, walk the main journey and read the native log, as the [device run](references/device-run.md) describes.
 
 ## 4. Verify the candidate
 
@@ -35,7 +37,7 @@ Use [app verification](references/verification.md) for the comparison, defect re
 
 ## 5. Fix, recheck, and report
 
-Repeat failures on the exact baseline and candidate under matched conditions. Preserve the observed failure before fixing it. Make the smallest in-scope change, rebuild if inputs changed, and rerun the failing case and affected checks. Carry unresolved baseline defects with their impact and keep unexercised cases open. Report the exact validated revision and artifacts, checks and caveats, open blockers, and whether the result is ready for the requested stage. Follow the repository's existing publication workflow and the user's scope.
+Repeat failures on the exact baseline and candidate under matched conditions. Preserve the observed failure before fixing it. Make the smallest in-scope change, rebuild if inputs changed, and rerun the failing case and affected checks. Carry unresolved baseline defects with their impact and keep unexercised cases open. Report the exact validated revision and artifacts, checks and caveats, open blockers, and whether the result is ready for the requested stage. A result is ready only after a passing device run on that exact revision for each supported platform, or with the missing run listed as an open blocker. Follow the repository's existing publication workflow and the user's scope.
 
 Project-specific evidence stays with the project. If the skill missed a decision that would have caught a failure, generalize the lesson and test it separately from the app fix.
 

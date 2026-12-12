@@ -81,11 +81,11 @@ So the skill makes the agent do the unglamorous part first. It records what the 
 | --- | --- | --- |
 | 1. Plan | Records the resolved Expo, React and React Native versions, package manager, toolchain, build profiles, platforms and who owns the native files on each platform. Normally splits a multi-SDK upgrade into one hop per SDK. A plan-only request ends here. | `migration.md`, plus `sdk-58.md` for a hop into SDK 58 |
 | 2. Baseline | Reproduces the CI install and checks before touching the app, captures a usable pre-upgrade build and records the failures that already exist. | |
-| 3. Migrate one hop | Aligns the Expo packages and third-party dependencies, applies the hop's breaking changes, then updates native projects by ownership: Continuous Native Generation (native folders regenerated from app config and plugins), hand-maintained, or mixed. | `migration.md`, `sdk-58.md` |
+| 3. Migrate one hop | Aligns the Expo packages and third-party dependencies, applies the hop's breaking changes, then updates native projects by ownership: Continuous Native Generation (native folders regenerated from app config and plugins), hand-maintained, or mixed. Then builds the app natively, launches it cold, walks the main journey and reads the native log. | `migration.md`, `sdk-58.md`, `device-run.md` |
 | 4. Verify | Walks the relevant screens and journeys on the actual candidate. Tests functionality and performance separately, and makes performance claims only from release builds on matched physical devices. | `verification.md`, `runtime-and-release.md` when OTA or release readiness is in scope |
 | 5. Fix, recheck, report | Repeats each failure on baseline and candidate, makes the smallest in-scope fix, reruns the failing case, then reports the validated revision, checks, caveats, open blockers and readiness. | `verification.md` |
 
-The skill is one file plus four references, and the agent opens a reference only when the stage needs it:
+The skill is one file plus five references, and the agent opens a reference only when the stage needs it:
 
 ```text
 expo-sdk-upgrade/
@@ -93,6 +93,7 @@ expo-sdk-upgrade/
 └── references/
     ├── migration.md             dependency alignment and native ownership
     ├── sdk-58.md                checks for a hop into SDK 58
+    ├── device-run.md            build, launch and read the native log after each hop
     ├── verification.md          test inventory, defect replay, result template
     └── runtime-and-release.md   OTA runtime compatibility and release readiness
 ```
