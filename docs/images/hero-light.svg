@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1346" viewBox="0 0 1200 673" role="img" aria-labelledby="t d">
 <title id="t">expo-sdk-upgrade, from the Casa Factory line</title>
-<desc id="d">An agent skill for Claude Code and Codex: upgrade Expo one hop at a time, then launch it. Below, the five stations of the Casa Factory line, where this skill works at the plan station, as run on 12 Dec 2026 on pull request 30 of the open-source Expo boilerplate: plan, 3 hops and 7 checks; build, one commit per hop; test, Jest 90 of 90 green; evidence, 3 launch failures caught on a simulator; CI/CD, GitHub Actions off so the 4 workflow steps ran locally. Dark mode (pull request 32) and German (pull request 33) ran the same line.</desc>
+<desc id="d">An agent skill for Claude Code and Codex: upgrade Expo one hop at a time, then launch it. Below, the five stations of the Casa Factory line, where this skill works at the plan station, as run on 12 Dec 2026 on pull request 30 of the open-source Expo boilerplate: plan, 3 hops and 7 checks; build, one commit per hop; test, Jest 90 of 90 green; evidence, 3 launch failures caught on a simulator; CI/CD, the 4 workflow steps ran locally first, then GitHub Actions passed on pull request 30 on Node 22. Dark mode (pull request 32) and German (pull request 33) ran the same line.</desc>
 <rect width="1200" height="673" rx="24" fill="#F5F7EE"/>
 <rect x="24" y="24" width="1152" height="625" rx="24" fill="#CCF63A" stroke="#0C0F0A" stroke-width="3"/>
 <rect x="68" y="68" width="259.2" height="46" rx="23" fill="#0C0F0A"/>
@@ -32,7 +32,7 @@
 <circle cx="1025.6" cy="418" r="21" fill="#0C0F0A"/>
 <text x="1025.6" y="425" font-family="'Hanken Grotesk', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="800" text-anchor="middle" fill="#FFFFFF">5</text>
 <text x="1025.6" y="482" font-family="'Hanken Grotesk', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="-1.04" text-anchor="middle" fill="#0C0F0A">CI/CD</text>
-<text x="1025.6" y="520" font-family="'Hanken Grotesk', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" text-anchor="middle" fill="#3F4638">Actions off,</text>
-<text x="1025.6" y="546" font-family="'Hanken Grotesk', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" text-anchor="middle" fill="#3F4638">4 steps run locally</text>
+<text x="1025.6" y="520" font-family="'Hanken Grotesk', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" text-anchor="middle" fill="#3F4638">Actions on,</text>
+<text x="1025.6" y="546" font-family="'Hanken Grotesk', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" text-anchor="middle" fill="#3F4638">CI green on PR #30</text>
 <text x="68" y="619" font-family="'Hanken Grotesk', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#0C0F0A">Same line, same day: dark mode (PR #32) and German (PR #33).</text>
 </svg>

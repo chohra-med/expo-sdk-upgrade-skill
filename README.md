@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/images/hero-light.png" alt="An agent skill for Claude Code and Codex: upgrade Expo one hop at a time, then launch it. Below, the five stations of the Casa Factory line, where this skill works at the plan station, as run on 12 Dec 2026 on pull request 30 of the open-source Expo boilerplate: plan, 3 hops and 7 checks; build, one commit per hop; test, Jest 90 of 90 green; evidence, 3 launch failures caught on a simulator; CI/CD, GitHub Actions off so the 4 workflow steps ran locally. Dark mode (pull request 32) and German (pull request 33) ran the same line." width="100%">
+<img src="docs/images/hero-light.png" alt="An agent skill for Claude Code and Codex: upgrade Expo one hop at a time, then launch it. Below, the five stations of the Casa Factory line, where this skill works at the plan station, as run on 12 Dec 2026 on pull request 30 of the open-source Expo boilerplate: plan, 3 hops and 7 checks; build, one commit per hop; test, Jest 90 of 90 green; evidence, 3 launch failures caught on a simulator; CI/CD, the 4 workflow steps ran locally first, then GitHub Actions passed on pull request 30 on Node 22. Dark mode (pull request 32) and German (pull request 33) ran the same line." width="100%">
 
 **Your agent plans, runs and checks Expo SDK upgrades against a baseline.**
 
@@ -25,7 +25,7 @@ Sponsored by [AI Mobile Launcher](https://aimobilelauncher.com?utm_source=github
 - **Build:** one commit per hop on the upgrade branch ([PR #30](https://github.com/chohra-med/expo_boilerplate/pull/30)).
 - **Test:** Jest 90 of 90 green, both bundle exports built, expo-doctor 19 of 20.
 - **Evidence:** a Release build on an iPhone 17 simulator, cold launch, the main journey and the native log. This station caught the 3 launch failures the tests missed.
-- **CI/CD:** GitHub Actions was off on the repo during the run, so the 4 workflow steps (install, type check, lint, tests) ran locally.
+- **CI/CD:** GitHub Actions was off on the repo during the run, so the 4 workflow steps (install, type check, lint, tests) ran locally. Once Actions was on, the CI run on PR #30 passed on Node 22, and #30 merged the same day.
 
 Dark mode ([PR #32](https://github.com/chohra-med/expo_boilerplate/pull/32)) and German ([PR #33](https://github.com/chohra-med/expo_boilerplate/pull/33)) went through the same five stations the same day. Both are merged.
 
