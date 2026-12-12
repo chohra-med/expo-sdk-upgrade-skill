@@ -3,14 +3,14 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/banner-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="docs/images/banner-light.png">
-  <img src="docs/images/banner-light.png" alt="expo-sdk-upgrade, an agent skill for Claude Code and Codex: upgrade Expo one hop at a time, then launch it. Below, the five stations of the Casa Factory line, where this skill works at the plan station, on a real run, 12 Dec 2026, Expo boilerplate PR 30: plan with 3 hops and 7 checks, build with 1 commit per hop, test with Jest 90 of 90 green, evidence with 3 launch failures caught, CI/CD with GitHub Actions off, so the 4 workflow steps ran locally. Dark mode (PR 32) and German (PR 33) ran the same line. Every PR is still open." width="100%">
+  <img src="docs/images/banner-light.png" alt="expo-sdk-upgrade, an agent skill for Claude Code and Codex: upgrade Expo one hop at a time, then launch it. Below, the five stations of the Casa Factory line, where this skill works at the plan station, on a real run, 12 Dec 2026, Expo boilerplate PR 30: plan with 3 hops and 7 checks, build with 1 commit per hop, test with Jest 90 of 90 green, evidence with 3 launch failures caught, CI/CD with GitHub Actions off, so the 4 workflow steps ran locally. Dark mode (PR 32) and German (PR 33) ran the same line." width="100%">
 </picture>
 
 **Your agent plans, runs and checks Expo SDK upgrades against a baseline.**
 
 An agent skill for Claude Code and Codex that plans, applies and verifies incremental Expo SDK upgrades in React Native apps, SDK 58 included. It normally moves one SDK at a time and checks every candidate build against a baseline captured before anything changed.
 
-It works on the line of [**Casa Factory**](https://casainnov.com/casa-factory?utm_source=github&utm_medium=readme&utm_campaign=expo-sdk-upgrade-skill), a software factory for AI coding agents. On 12 Dec 2026 its five stations (plan, build, test, evidence, CI/CD) ran three tickets on the open-source [Expo boilerplate](https://github.com/chohra-med/expo_boilerplate): [SDK 55 to 58](https://github.com/chohra-med/expo_boilerplate/pull/30), where this skill did the planning and the checks, then [dark mode](https://github.com/chohra-med/expo_boilerplate/pull/32) and [German](https://github.com/chohra-med/expo_boilerplate/pull/33). All three pull requests are still open.
+It works on the line of [**Casa Factory**](https://casainnov.com/casa-factory?utm_source=github&utm_medium=readme&utm_campaign=expo-sdk-upgrade-skill), a software factory for AI coding agents. On 12 Dec 2026 its five stations (plan, build, test, evidence, CI/CD) ran three tickets on the open-source [Expo boilerplate](https://github.com/chohra-med/expo_boilerplate): [SDK 55 to 58](https://github.com/chohra-med/expo_boilerplate/pull/30), where this skill did the planning and the checks, then [dark mode](https://github.com/chohra-med/expo_boilerplate/pull/32) and [German](https://github.com/chohra-med/expo_boilerplate/pull/33).
 
 <!--
   Badges go here once the repo is public (no badges while it is private):
@@ -87,7 +87,7 @@ The skill took the open-source [Expo boilerplate](https://github.com/chohra-med/
 | --- | --- |
 | The React Native Firebase config plugin could not find its insertion point in the SDK 58 `AppDelegate.swift`, so `FirebaseApp.configure()` never ran. | `No Firebase App '[DEFAULT]' has been created` |
 | `react-native-nitro-modules` 0.35.4 does not implement the selector React Native 0.88 calls. | `Failed to install Nitro` |
-| React Navigation 6 stack and drawer call `InteractionManager.createInteractionHandle`, which React Native 0.88 removed. | `Cannot read property 'createInteractionHandle' of undefined` |
+| React Navigation 6 stack and drawer call `InteractionManager.createInteractionHandle`, which React Native removed. | `Cannot read property 'createInteractionHandle' of undefined` |
 
 No JavaScript check can see these three. So the skill now builds and launches every hop before it calls the hop green, with three cheap checks before the build ([`references/device-run.md`](references/device-run.md)).
 
