@@ -1,12 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="t d">
 <title id="t">One run, five stages</title>
 <desc id="d">Five stages: plan, baseline, one hop, verify, fix and report. Stage 3 aligns dependencies, then builds and launches the app. A plan-only request ends after the plan. After a validated hop, the next SDK hop starts again at stage 3.</desc>
-<rect x="0" y="0" width="1200" height="380" rx="18" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1200" height="380" rx="18" fill="#F5F7EE"/>
 <text x="40" y="50" font-family="'Hanken Grotesk', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="1.6" fill="#3F4638">ONE RUN, FIVE STAGES</text>
 <defs>
 <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0C0F0A"/></marker>
 </defs>
-<rect x="46" y="90" width="196" height="156" rx="18" fill="#0C0F0A"/>
 <rect x="40" y="84" width="196" height="156" rx="18" fill="#FFFFFF" stroke="#0C0F0A" stroke-width="3"/>
 <circle cx="76" cy="122" r="17" fill="#0C0F0A"/>
 <text x="76" y="128" text-anchor="middle" font-family="'Hanken Grotesk', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#FFFFFF">1</text>
@@ -14,7 +13,6 @@
 <text x="60" y="204" font-family="'Hanken Grotesk', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#3F4638">Versions, toolchain,</text>
 <text x="60" y="224" font-family="'Hanken Grotesk', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#3F4638">native ownership</text>
 <line x1="240" y1="162.0" x2="265" y2="162.0" stroke="#0C0F0A" stroke-width="3" marker-end="url(#a)"/>
-<rect x="277" y="90" width="196" height="156" rx="18" fill="#0C0F0A"/>
 <rect x="271" y="84" width="196" height="156" rx="18" fill="#FFFFFF" stroke="#0C0F0A" stroke-width="3"/>
 <circle cx="307" cy="122" r="17" fill="#0C0F0A"/>
 <text x="307" y="128" text-anchor="middle" font-family="'Hanken Grotesk', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#FFFFFF">2</text>
@@ -22,7 +20,6 @@
 <text x="291" y="204" font-family="'Hanken Grotesk', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#3F4638">CI install, checks,</text>
 <text x="291" y="224" font-family="'Hanken Grotesk', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#3F4638">pre-upgrade build</text>
 <line x1="471" y1="162.0" x2="496" y2="162.0" stroke="#0C0F0A" stroke-width="3" marker-end="url(#a)"/>
-<rect x="508" y="90" width="196" height="156" rx="18" fill="#0C0F0A"/>
 <rect x="502" y="84" width="196" height="156" rx="18" fill="#CCF63A" stroke="#0C0F0A" stroke-width="3"/>
 <circle cx="538" cy="122" r="17" fill="#0C0F0A"/>
 <text x="538" y="128" text-anchor="middle" font-family="'Hanken Grotesk', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#FFFFFF">3</text>
@@ -30,7 +27,6 @@
 <text x="522" y="204" font-family="'Hanken Grotesk', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#0C0F0A">Align deps, then</text>
 <text x="522" y="224" font-family="'Hanken Grotesk', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#0C0F0A">build and launch it</text>
 <line x1="702" y1="162.0" x2="727" y2="162.0" stroke="#0C0F0A" stroke-width="3" marker-end="url(#a)"/>
-<rect x="739" y="90" width="196" height="156" rx="18" fill="#0C0F0A"/>
 <rect x="733" y="84" width="196" height="156" rx="18" fill="#FFFFFF" stroke="#0C0F0A" stroke-width="3"/>
 <circle cx="769" cy="122" r="17" fill="#0C0F0A"/>
 <text x="769" y="128" text-anchor="middle" font-family="'Hanken Grotesk', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#FFFFFF">4</text>
@@ -38,7 +34,6 @@
 <text x="753" y="204" font-family="'Hanken Grotesk', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#3F4638">Screens, journeys,</text>
 <text x="753" y="224" font-family="'Hanken Grotesk', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#3F4638">release builds</text>
 <line x1="933" y1="162.0" x2="958" y2="162.0" stroke="#0C0F0A" stroke-width="3" marker-end="url(#a)"/>
-<rect x="970" y="90" width="196" height="156" rx="18" fill="#0C0F0A"/>
 <rect x="964" y="84" width="196" height="156" rx="18" fill="#FFFFFF" stroke="#0C0F0A" stroke-width="3"/>
 <circle cx="1000" cy="122" r="17" fill="#0C0F0A"/>
 <text x="1000" y="128" text-anchor="middle" font-family="'Hanken Grotesk', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#FFFFFF">5</text>

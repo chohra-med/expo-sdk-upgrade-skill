@@ -90,6 +90,8 @@ The skill took the open-source [Expo boilerplate](https://github.com/chohra-med/
 
 No JavaScript check can see these three. So the skill now builds and launches every hop before it calls the hop green, with three cheap checks before the build ([`references/device-run.md`](references/device-run.md)).
 
+<img src="docs/images/gap-light.png" alt="What each check saw on SDK 58, Expo boilerplate PR 30. Left, the JavaScript checks run in Node with no app on a device looked fine: Jest 90 of 90 green, both bundle exports built, expo-doctor 19 of 20. Right, the device run, a Release build with a cold launch and the native log, caught 3 launch failures: Firebase never configured, Nitro modules failed to install, and createInteractionHandle is gone. Every hop now launches before it counts as green." width="100%">
+
 With local workarounds for the three, the device run walked the whole journey on SDK 58. These are its screens. The real fixes are now three commits in PR #30 ([`b632d2e`](https://github.com/chohra-med/expo_boilerplate/commit/b632d2e) Firebase, [`2e21965`](https://github.com/chohra-med/expo_boilerplate/commit/2e21965) Nitro 0.37.2, [`641bf2a`](https://github.com/chohra-med/expo_boilerplate/commit/641bf2a) React Navigation), and a fresh Release build with them launches and walks the same journey.
 
 <table>
