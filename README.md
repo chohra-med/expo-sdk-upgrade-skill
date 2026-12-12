@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/images/banner-light.png" alt="expo-sdk-upgrade, an agent skill for Claude Code and Codex: upgrade Expo one hop at a time, then launch it. Below, the five stations of the Casa Factory line, where this skill works at the plan station, on a real run, 12 Dec 2026, Expo boilerplate PR 30: plan with 3 hops and 7 checks, build with 1 commit per hop, test with Jest 90 of 90 green, evidence with 3 launch failures caught, CI/CD with GitHub Actions off, so the 4 workflow steps ran locally. Dark mode (PR 32) and German (PR 33) ran the same line." width="100%">
+<img src="docs/images/hero-light.png" alt="An agent skill for Claude Code and Codex: upgrade Expo one hop at a time, then launch it. Below, the five stations of the Casa Factory line, where this skill works at the plan station, as run on 12 Dec 2026 on pull request 30 of the open-source Expo boilerplate: plan, 3 hops and 7 checks; build, one commit per hop; test, Jest 90 of 90 green; evidence, 3 launch failures caught on a simulator; CI/CD, GitHub Actions off so the 4 workflow steps ran locally. Dark mode (pull request 32) and German (pull request 33) ran the same line." width="100%">
 
 **Your agent plans, runs and checks Expo SDK upgrades against a baseline.**
 
