@@ -1,10 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/banner-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="docs/images/banner-light.png">
-  <img src="docs/images/banner-light.png" alt="expo-sdk-upgrade, an agent skill for Claude Code and Codex: upgrade Expo one hop at a time, then launch it. Below, the five stations of the Casa Factory line, where this skill works at the plan station, on a real run, 12 Dec 2026, Expo boilerplate PR 30: plan with 3 hops and 7 checks, build with 1 commit per hop, test with Jest 90 of 90 green, evidence with 3 launch failures caught, CI/CD with GitHub Actions off, so the 4 workflow steps ran locally. Dark mode (PR 32) and German (PR 33) ran the same line." width="100%">
-</picture>
+<img src="docs/images/banner-light.png" alt="expo-sdk-upgrade, an agent skill for Claude Code and Codex: upgrade Expo one hop at a time, then launch it. Below, the five stations of the Casa Factory line, where this skill works at the plan station, on a real run, 12 Dec 2026, Expo boilerplate PR 30: plan with 3 hops and 7 checks, build with 1 commit per hop, test with Jest 90 of 90 green, evidence with 3 launch failures caught, CI/CD with GitHub Actions off, so the 4 workflow steps ran locally. Dark mode (PR 32) and German (PR 33) ran the same line." width="100%">
 
 **Your agent plans, runs and checks Expo SDK upgrades against a baseline.**
 
@@ -12,11 +8,8 @@ An agent skill for Claude Code and Codex that plans, applies and verifies increm
 
 It works on the line of [**Casa Factory**](https://casainnov.com/casa-factory?utm_source=github&utm_medium=readme&utm_campaign=expo-sdk-upgrade-skill), a software factory for AI coding agents. On 12 Dec 2026 its five stations (plan, build, test, evidence, CI/CD) ran three tickets on the open-source [Expo boilerplate](https://github.com/chohra-med/expo_boilerplate): [SDK 55 to 58](https://github.com/chohra-med/expo_boilerplate/pull/30), where this skill did the planning and the checks, then [dark mode](https://github.com/chohra-med/expo_boilerplate/pull/32) and [German](https://github.com/chohra-med/expo_boilerplate/pull/33).
 
-<!--
-  Badges go here once the repo is public (no badges while it is private):
-  [![license](https://img.shields.io/github/license/chohra-med/expo-sdk-upgrade-skill.svg)](LICENSE)
-  [![stars](https://img.shields.io/github/stars/chohra-med/expo-sdk-upgrade-skill.svg?style=social)](https://github.com/chohra-med/expo-sdk-upgrade-skill)
--->
+[![license](https://img.shields.io/github/license/chohra-med/expo-sdk-upgrade-skill.svg)](LICENSE)
+[![stars](https://img.shields.io/github/stars/chohra-med/expo-sdk-upgrade-skill.svg?style=social)](https://github.com/chohra-med/expo-sdk-upgrade-skill)
 
 Created by [**Malik Chohra**](https://getwireai.com?utm_source=github&utm_medium=readme&utm_campaign=creator) · [Code Meet AI newsletter](https://codemeetai.substack.com?utm_source=github&utm_medium=readme&utm_campaign=newsletter)
 
@@ -25,6 +18,16 @@ Sponsored by [AI Mobile Launcher](https://aimobilelauncher.com?utm_source=github
 </div>
 
 ---
+
+## What each factory station did on the run
+
+- **Plan:** the skill read the app and split SDK 55 to 58 into 3 hops, with 7 checks to pass before a hop counts as green.
+- **Build:** one commit per hop on the upgrade branch ([PR #30](https://github.com/chohra-med/expo_boilerplate/pull/30)).
+- **Test:** Jest 90 of 90 green, both bundle exports built, expo-doctor 19 of 20.
+- **Evidence:** a Release build on an iPhone 17 simulator, cold launch, the main journey and the native log. This station caught the 3 launch failures the tests missed.
+- **CI/CD:** GitHub Actions was off on the repo during the run, so the 4 workflow steps (install, type check, lint, tests) ran locally.
+
+Dark mode ([PR #32](https://github.com/chohra-med/expo_boilerplate/pull/32)) and German ([PR #33](https://github.com/chohra-med/expo_boilerplate/pull/33)) went through the same five stations the same day. Both are merged.
 
 ## Start
 
@@ -73,11 +76,7 @@ Use $expo-sdk-upgrade to plan our upgrade to Expo SDK 58. Identify each SDK hop,
 
 <br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/flow-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="docs/images/flow-light.png">
-  <img src="docs/images/flow-light.png" alt="One run, five stages: plan, baseline, one hop, verify, fix and report. Stage 3 aligns dependencies, then builds and launches the app. A plan-only request ends after the plan; the next SDK hop restarts at stage 3 from a validated checkpoint." width="100%">
-</picture>
+<img src="docs/images/flow-light.png" alt="One run, five stages: plan, baseline, one hop, verify, fix and report. Stage 3 aligns dependencies, then builds and launches the app. A plan-only request ends after the plan; the next SDK hop restarts at stage 3 from a validated checkpoint." width="100%">
 
 ## What it found on a real app
 
@@ -91,7 +90,7 @@ The skill took the open-source [Expo boilerplate](https://github.com/chohra-med/
 
 No JavaScript check can see these three. So the skill now builds and launches every hop before it calls the hop green, with three cheap checks before the build ([`references/device-run.md`](references/device-run.md)).
 
-With local workarounds for the three, the device run walked the whole journey on SDK 58. These are its screens. PR #30 stays open until the real fixes land in it.
+With local workarounds for the three, the device run walked the whole journey on SDK 58. These are its screens. The real fixes are now three commits in PR #30 ([`b632d2e`](https://github.com/chohra-med/expo_boilerplate/commit/b632d2e) Firebase, [`2e21965`](https://github.com/chohra-med/expo_boilerplate/commit/2e21965) Nitro 0.37.2, [`641bf2a`](https://github.com/chohra-med/expo_boilerplate/commit/641bf2a) React Navigation), and a fresh Release build with them launches and walks the same journey.
 
 <table>
   <tr>
